@@ -1,0 +1,824 @@
+
+{
+  "quiz": [
+    {
+      "question": "What is the typical range of carbon molecules found in the pure hydrocarbons that make up jet fuel?",
+      "answerOptions": [
+{
+"text": "C<sub>7</sub> to C<sub>17</sub>",
+"isCorrect": true,
+"rationale": "Jet fuel is generally composed of hydrocarbons ranging from C7 to C17."
+},
+{
+"text": "C<sub>1</sub> to C<sub>5</sub>",
+"isCorrect": false,
+"rationale": "These are light gases like methane and pentane."
+},
+{
+"text": "C<sub>20</sub> to C<sub>30</sub>",
+"isCorrect": false,
+"rationale": "These are heavier hydrocarbons found in waxes and oils."
+},
+{
+"text": "C<sub>8</sub> to C<sub>12</sub>",
+"isCorrect": false,
+"rationale": "This is only a subset of the full jet fuel hydrocarbon range."
+}
+    ],
+      "hint": "Consider the full span of hydrocarbon chain lengths mentioned in the technical overview of fuel composition.",
+      "isCorrect": null
+    },
+    {
+      "question": "According to the jet fuel compositional standards, what is the maximum allowable percentage of aromatics?",
+      "answerOptions": [
+        {
+          "text": "25%",
+          "isCorrect": true,
+          "rationale": "The source material explicitly states there is a limitation that aromatics cannot exceed 25% of the fuel composition."
+        },
+        {
+          "text": "50%",
+          "isCorrect": false,
+          "rationale": "A 50% limit is incorrect; while aromatics provide necessary properties like seal swelling, excessive amounts can lead to soot and engine issues."
+        },
+        {
+          "text": "10%",
+          "isCorrect": false,
+          "rationale": "This is too low; aromatics are required at certain levels for the operability of the current aircraft fleet, specifically for swelling elastomer seals."
+        },
+        {
+          "text": "75%",
+          "isCorrect": false,
+          "rationale": "This would be far too high for standard aviation fuel specifications and would likely violate safety and certification criteria."
+        }
+      ],
+      "hint": "This percentage is a critical cap to ensure engine performance and safety standards are maintained.",
+      "isCorrect": null
+    },
+    {
+      "question": "Which of the following hydrocarbon families is strictly prohibited in jet fuel because they cause engine problems?",
+      "answerOptions": [
+        {
+          "text": "Olefins",
+          "isCorrect": true,
+          "rationale": "Olefins contain double bonds that make the fuel unstable, which can lead to deposits in the engine and fuel system."
+        },
+        {
+          "text": "Isoalkanes",
+          "isCorrect": false,
+          "rationale": "Isoalkanes are a standard and necessary component of jet fuel, contributing to its performance throughout the flight envelope."
+        },
+        {
+          "text": "Cycloalkanes",
+          "isCorrect": false,
+          "rationale": "Cycloalkanes are one of the four main families of molecules found in typical jet fuel mixtures."
+        },
+        {
+          "text": "Normal alkanes",
+          "isCorrect": false,
+          "rationale": "Normal alkanes are basic building blocks of paraffinic fuels and are entirely permissible in aviation fuel."
+        }
+      ],
+      "hint": "Think about molecules with double carbon bonds that might reduce the stability of the fuel.",
+      "isCorrect": null
+    },
+    {
+      "question": "Beyond being burned for propulsion, what is one of the secondary 'fit-for-purpose' roles that fuel plays within an aircraft system?",
+      "answerOptions": [
+        {
+          "text": "Hydraulic fluid",
+          "isCorrect": true,
+          "rationale": "The material notes that aviation fuel is used as a coolant, lubricant, ballast fluid, and hydraulic fluid before it is actually burned."
+        },
+        {
+          "text": "Windscreen de-icer",
+          "isCorrect": false,
+          "rationale": "While de-icing is critical for aviation, jet fuel is not used for this purpose; specialized chemical sprays are used instead."
+        },
+        {
+          "text": "In-flight oxygen source",
+          "isCorrect": false,
+          "rationale": "Aviation fuel is a hydrocarbon and does not serve as a breathable oxygen source for the cabin or crew."
+        },
+        {
+          "text": "Cabin insulation",
+          "isCorrect": false,
+          "rationale": "Fuel is stored in tanks within the wings and fuselage but does not function as an insulation material for the cabin."
+        }
+      ],
+      "hint": "Consider how the fuel might be used to transmit power or manage heat before reaching the engine.",
+      "isCorrect": null
+    },
+    {
+      "question": "What is the primary reason the aviation industry insists on 'drop-in' fuels rather than changing aircraft technology?",
+      "answerOptions": [
+        {
+          "text": "To avoid billions of pounds in infrastructure and engine redesign costs.",
+          "isCorrect": true,
+          "rationale": "The source explains that changing infrastructure and re-engineering the fleet would be a 'non-starter' due to the massive investment required."
+        },
+        {
+          "text": "To ensure that SAF has a higher carbon footprint than petroleum.",
+          "isCorrect": false,
+          "rationale": "The goal of SAF is to lower the carbon footprint; the 'drop-in' nature is about logistical and financial feasibility."
+        },
+        {
+          "text": "Because petroleum-based fuels are currently illegal to use in modern engines.",
+          "isCorrect": false,
+          "rationale": "Petroleum-based fuels are still the industry standard and are entirely legal for use in all commercial aircraft."
+        },
+        {
+          "text": "To allow for the use of leaded additives in commercial jet engines.",
+          "isCorrect": false,
+          "rationale": "Jet fuel does not use lead; leaded fuel (Avgas) is a separate issue related to piston-engine aircraft."
+        }
+      ],
+      "hint": "Think about the logistical and financial barriers of replacing entire fleets of planes and airport fuel systems.",
+      "isCorrect": null
+    },
+    {
+      "question": "When did the first commercial flight using a Sustainable Aviation Fuel (SAF) blend occur?",
+      "answerOptions": [
+        {
+          "text": "March 2016",
+          "isCorrect": true,
+          "rationale": "Steve Zanka mentions that the first commercial flight with a SAF blend was made in March 2016."
+        },
+        {
+          "text": "January 2012",
+          "isCorrect": false,
+          "rationale": "While research was active in 2012, the specific milestone of the first commercial flight mentioned in the text occurred four years later."
+        },
+        {
+          "text": "December 2020",
+          "isCorrect": false,
+          "rationale": "This date is much later than the actual first commercial SAF flight, which happened in the mid-2010s."
+        },
+        {
+          "text": "July 2007",
+          "isCorrect": false,
+          "rationale": "2007 was when the Great Lakes Bioenergy Research Centre was founded, but commercial SAF flights were not yet a reality."
+        }
+      ],
+      "hint": "The first flight took place approximately mid-way through the last decade.",
+      "isCorrect": null
+    },
+    {
+      "question": "What is the industry goal for domestic SAF production in the US by the end of 2030?",
+      "answerOptions": [
+        {
+          "text": "3 billion gallons",
+          "isCorrect": true,
+          "rationale": "The industry is working towards a specific trend line aimed at producing 3 billion gallons of SAF annually by 2030."
+        },
+        {
+          "text": "240 million gallons",
+          "isCorrect": false,
+          "rationale": "240 million gallons was the actual domestic production achieved recently, not the 2030 goal."
+        },
+        {
+          "text": "500 million gallons",
+          "isCorrect": false,
+          "rationale": "500 million gallons represents the current estimated production capacity, which is still well below the 2030 target."
+        },
+        {
+          "text": "10 billion gallons",
+          "isCorrect": false,
+          "rationale": "10 billion is far beyond the cited industry goal of 3 billion gallons by 2030 mentioned in the webinar."
+        }
+      ],
+      "hint": "This target is a significant increase from current levels, moving into the billions.",
+      "isCorrect": null
+    },
+    {
+      "question": "Why is the US currently not utilising its full SAF production capacity of approximately 500 million gallons?",
+      "answerOptions": [
+        {
+          "text": "Policy incentives make it more profitable to produce renewable diesel for road transport.",
+          "isCorrect": true,
+          "rationale": "Steve Zanka explains that current policy mechanisms can shunt production capacity toward the diesel market because it is more profitable."
+        },
+        {
+          "text": "There is zero demand from commercial airlines for SAF products.",
+          "isCorrect": false,
+          "rationale": "The source material notes that there is significant interest from airline partners, but price points remain the barrier."
+        },
+        {
+          "text": "Existing aircraft engines cannot safely burn any percentage of SAF.",
+          "isCorrect": false,
+          "rationale": "Engines are already certified to burn SAF blends, and SAF has been delivered continuously to airports like LAX since 2016."
+        },
+        {
+          "text": "All SAF refineries were recently closed due to new environmental regulations.",
+          "isCorrect": false,
+          "rationale": "The refineries are active; the issue is that they are being used to produce other fuels like renewable diesel instead of SAF."
+        }
+      ],
+      "hint": "Consider the competition for the same production assets between different types of renewable fuels.",
+      "isCorrect": null
+    },
+    {
+      "question": "Which ASTM standard is used to qualify synthetic blending components for use in aviation fuel?",
+      "answerOptions": [
+        {
+          "text": "ASTM D7566",
+          "isCorrect": true,
+          "rationale": "The presentation explicitly references ASTM D7566 as the standard that currently defines the eight qualified pathways for SAF."
+        },
+        {
+          "text": "ASTM D1655",
+          "isCorrect": false,
+          "rationale": "ASTM D1655 is the standard for conventional jet fuel; synthetic fuels are first qualified under D7566 before being integrated."
+        },
+        {
+          "text": "ASTM E100",
+          "isCorrect": false,
+          "rationale": "ASTM E100 is a standard for hydrometers and is unrelated to the qualification of sustainable aviation fuels."
+        },
+        {
+          "text": "ASTM F44",
+          "isCorrect": false,
+          "rationale": "ASTM F44 refers to chlorinated poly(vinyl chloride) (CPVC) piping and is not part of the aviation fuel certification process."
+        }
+      ],
+      "hint": "This specific standard governs the pathways for producing and blending synthetic aviation fuels.",
+      "isCorrect": null
+    },
+    {
+      "question": "What specific component of wood is described as the largest source of natural aromatics in the world?",
+      "answerOptions": [
+        {
+          "text": "Lignin",
+          "isCorrect": true,
+          "rationale": "Elvis Ebocad explains that lignin is a very aromatic portion of wood and represents the largest natural source of these chemicals."
+        },
+        {
+          "text": "Cellulose",
+          "isCorrect": false,
+          "rationale": "Cellulose is a carbohydrate polymer composed of glucose and is not the primary source of aromatics in wood."
+        },
+        {
+          "text": "Hemicellulose",
+          "isCorrect": false,
+          "rationale": "Hemicellulose is a complex carbohydrate, but like cellulose, it does not provide the aromatic structure that lignin does."
+        },
+        {
+          "text": "Bark",
+          "isCorrect": false,
+          "rationale": "Bark is a structural layer of the tree, but the specific chemical compound identified for its aromatic properties is lignin."
+        }
+      ],
+      "hint": "This substance is often the leftover part of woody biomass that researchers are trying to 'valorise'.",
+      "isCorrect": null
+    },
+    {
+      "question": "In the context of technology development, what does 'TRL' stand for?",
+      "answerOptions": [
+        {
+          "text": "Technology Readiness Level",
+          "isCorrect": true,
+          "rationale": "TRL is a common scale used to describe the maturity of a technology, from basic research (TRL 1-3) to commercial deployment."
+        },
+        {
+          "text": "Total Resource Limitation",
+          "isCorrect": false,
+          "rationale": "While resources are a limit, TRL specifically refers to the stage of technical development and maturity."
+        },
+        {
+          "text": "Thermal Reaction Loss",
+          "isCorrect": false,
+          "rationale": "Thermal reaction loss is not a standard industry term used to describe the scale or complexity of a production facility."
+        },
+        {
+          "text": "Technical Refinement Lead",
+          "isCorrect": false,
+          "rationale": "TRL refers to the status of the technology itself, not a person or a management role in the project."
+        }
+      ],
+      "hint": "It is a numerical scale used to track how close a new invention is to being ready for the real world.",
+      "isCorrect": null
+    },
+    {
+      "question": "What is the primary feedstock used in the 'HEFA' pathway, which is currently the only widely available commercial pathway for SAF?",
+      "answerOptions": [
+        {
+          "text": "Fats, oils, and greases (FOG)",
+          "isCorrect": true,
+          "rationale": "The HEFA pathway uses vegetable oils, used cooking oil, and animal fats to produce fuel."
+        },
+        {
+          "text": "Woody biomass",
+          "isCorrect": false,
+          "rationale": "Woody biomass is used in other pathways, but HEFA specifically relies on lipids (fats and oils)."
+        },
+        {
+          "text": "Municipal Solid Waste (MSW)",
+          "isCorrect": false,
+          "rationale": "MSW is used in pathways like Fischer-Tropsch, but HEFA requires cleaner lipid-based feedstocks."
+        },
+        {
+          "text": "Corn stover",
+          "isCorrect": false,
+          "rationale": "Corn stover is a lignocellulosic material, whereas HEFA requires biological oils or fats."
+        }
+      ],
+      "hint": "This feedstock is commonly sourced from used cooking oil or soybean oil.",
+      "isCorrect": null
+    },
+    {
+      "question": "How much 'neat' SAF is currently allowed to be introduced into an existing petroleum refinery through co-processing?",
+      "answerOptions": [
+        {
+          "text": "Up to 10%",
+          "isCorrect": true,
+          "rationale": "The source material notes that as of now, you can only co-process up to 10% sustainable materials in an existing refinery."
+        },
+        {
+          "text": "Exactly 50%",
+          "isCorrect": false,
+          "rationale": "50% is the limit for blending finished SAF with jet fuel, but it is much higher than what is allowed for co-processing at the refinery stage."
+        },
+        {
+          "text": "No more than 1%",
+          "isCorrect": false,
+          "rationale": "While the percentage is small, the current allowance is actually up to 10%, not just 1%."
+        },
+        {
+          "text": "Up to 75%",
+          "isCorrect": false,
+          "rationale": "Allowing 75% renewable content in a standard petroleum refinery would exceed current regulatory and technical limits."
+        }
+      ],
+      "hint": "This percentage is relatively low, reflecting the cautious integration into large-scale petroleum infrastructure.",
+      "isCorrect": null
+    },
+    {
+      "question": "Which US state recently passed a production tax credit bill specifically targeted at using forestry residues for SAF?",
+      "answerOptions": [
+        {
+          "text": "Arkansas",
+          "isCorrect": true,
+          "rationale": "Steve Zanka mentions that Arkansas passed a production tax credit bill last year focused on forestry residues."
+        },
+        {
+          "text": "Wisconsin",
+          "isCorrect": false,
+          "rationale": "While a similar initiative is being discussed in Wisconsin, Arkansas is the state cited as having already passed such a bill."
+        },
+        {
+          "text": "California",
+          "isCorrect": false,
+          "rationale": "California has a well-known Low Carbon Fuel Standard, but Arkansas is highlighted for its specific forestry residue tax credit."
+        },
+        {
+          "text": "Michigan",
+          "isCorrect": false,
+          "rationale": "Michigan has bills introduced in the House and Senate, but the Arkansas bill is cited as a passed example from the previous year."
+        }
+      ],
+      "hint": "This southern state is using its timber industry resources to attract SAF production.",
+      "isCorrect": null
+    },
+    {
+      "question": "What is the goal of the 'Cascadia Accelerator' initiative in the Northwest region of the US and British Columbia?",
+      "answerOptions": [
+        {
+          "text": "Produce 1 billion gallons of SAF annually by 2035.",
+          "isCorrect": true,
+          "rationale": "The Cascadia Accelerator aims to reach a production capacity of 1 billion gallons of SAF per year from that specific region by 2035."
+        },
+        {
+          "text": "Replace all Boeing 737 engines with electric motors by 2030.",
+          "isCorrect": false,
+          "rationale": "The initiative is focused on SAF production, not the complete replacement of aircraft engines with electric technology."
+        },
+        {
+          "text": "Ban all petroleum-based jet fuel imports by 2025.",
+          "isCorrect": false,
+          "rationale": "The goal is to increase SAF production capacity, not to place an immediate ban on conventional fuel imports."
+        },
+        {
+          "text": "Provide free SAF to all private pilots in the region.",
+          "isCorrect": false,
+          "rationale": "The initiative is a broad economic and industrial effort, not a free fuel programme for individuals."
+        }
+      ],
+      "hint": "The goal is measured in billions of gallons and set for the mid-2030s.",
+      "isCorrect": null
+    },
+    {
+      "question": "In Michigan, what is the proposed value of the tax credit per gallon of SAF produced or blended in the state?",
+      "answerOptions": [
+        {
+          "text": "Up to 2",
+          "isCorrect": true,
+          "rationale": "Jane McCur notes that the bills in Michigan would create a tax credit of up to 2 per gallon of SAF."
+        },
+        {
+          "text": "5",
+          "isCorrect": false,
+          "rationale": "A 5 credit would be unusually high for state-level fuel incentives; the proposed amount is up to 2."
+        },
+        {
+          "text": "50 cents",
+          "isCorrect": false,
+          "rationale": "While any incentive helps, the Michigan proposal is more aggressive, aiming for a credit of up to 2 per gallon."
+        },
+        {
+          "text": "The credit is based on the price of oil, not a fixed dollar amount.",
+          "isCorrect": false,
+          "rationale": "The Michigan legislation defines a specific maximum dollar amount per gallon rather than a floating price based on oil."
+        }
+      ],
+      "hint": "The amount is a single-digit dollar figure intended to help bridge the cost gap with conventional fuel.",
+      "isCorrect": null
+    },
+    {
+      "question": "What is the purpose of a 'Low Carbon Fuel Standard' (LCFS) or 'Clean Fuel Standard'?",
+      "answerOptions": [
+        {
+          "text": "To create a market mechanism that incentivizes fuels with the lowest 'well-to-wheels' carbon intensity.",
+          "isCorrect": true,
+          "rationale": "Jane McCur describes LCFS as a policy that rewards fuel providers for having the least carbon-intensive fuels based on their full lifecycle energy use."
+        },
+        {
+          "text": "To mandate that all cars must be electric by the end of the decade.",
+          "isCorrect": false,
+          "rationale": "LCFS is fuel-neutral and rewards low carbon intensity across various energy types, including liquid fuels and electricity."
+        },
+        {
+          "text": "To provide a direct government grant to every farmer who grows corn.",
+          "isCorrect": false,
+          "rationale": "An LCFS is a market-based credit system rather than a direct grant program for agricultural production."
+        },
+        {
+          "text": "To tax airlines for every passenger they fly to international destinations.",
+          "isCorrect": false,
+          "rationale": "LCFS focuses on the carbon intensity of the fuel itself, not on passenger numbers or international travel fees."
+        }
+      ],
+      "hint": "This policy looks at the total energy consumed to get the fuel from its source into a vehicle.",
+      "isCorrect": null
+    },
+    {
+      "question": "Which organisation is identified as a multidisciplinary research leader on the UW-Madison campus focused on clean energy transitions?",
+      "answerOptions": [
+        {
+          "text": "Wisconsin Energy Institute (WEI)",
+          "isCorrect": true,
+          "rationale": "The webinar host, the Wisconsin Energy Institute, is described as having the mission to lead clean energy research, education, and outreach at UW-Madison."
+        },
+        {
+          "text": "Michigan Corn Growers Association",
+          "isCorrect": false,
+          "rationale": "The Michigan Corn Growers Association is a partner mentioned by Jane McCur, but it is not a UW-Madison research institute."
+        },
+        {
+          "text": "Federal Aviation Administration (FAA)",
+          "isCorrect": false,
+          "rationale": "The FAA is a government regulatory agency, not a university-based research institute at Wisconsin."
+        },
+        {
+          "text": "Clean Fuels Michigan",
+          "isCorrect": false,
+          "rationale": "Clean Fuels Michigan is a non-profit trade association based in Michigan, not a research institute at UW-Madison."
+        }
+      ],
+      "hint": "This institute hosts the 'Forward in Energy Forum' and focuses on campus-wide clean energy solutions.",
+      "isCorrect": null
+    },
+    {
+      "question": "Why does Tim Donohue suggest that petroleum refineries are able to sell gasoline at a relatively low price?",
+      "answerOptions": [
+        {
+          "text": "They make roughly half of their profit from high-value chemicals produced from a small portion of the barrel.",
+          "isCorrect": true,
+          "rationale": "The text explains that about 20% of a barrel goes to chemicals, which account for 50% of the profit, allowing fuel prices to be offset."
+        },
+        {
+          "text": "The government provides a 10 per gallon subsidy for every gallon of gasoline sold.",
+          "isCorrect": false,
+          "rationale": "While subsidies exist, the specific economic point made by Donohue refers to the high-value co-products like chemicals."
+        },
+        {
+          "text": "Petroleum-based fuels are naturally cheaper to extract than growing corn.",
+          "isCorrect": false,
+          "rationale": "Extracting petroleum is an established industry, but the specific economic mechanism mentioned is the cross-subsidisation from chemical profits."
+        },
+        {
+          "text": "They do not have to pay any taxes on the fuel they produce.",
+          "isCorrect": false,
+          "rationale": "Refineries pay various taxes; the source focuses on the business model of using co-products to manage fuel costs."
+        }
+      ],
+      "hint": "Think about the other products, besides fuel, that come out of a modern refinery.",
+      "isCorrect": null
+    },
+    {
+      "question": "What is one potential feedstock for SAF that is mentioned in the context of the dairy industry in Wisconsin?",
+      "answerOptions": [
+        {
+          "text": "Cheese and yogurt whey",
+          "isCorrect": true,
+          "rationale": "The source mentions that researchers have been asked what they can do with residues like cheese and yogurt whey."
+        },
+        {
+          "text": "Old tractor tyres",
+          "isCorrect": false,
+          "rationale": "While tyres can be used for pyrolysis oil, they are not a product of the dairy industry mentioned in this specific context."
+        },
+        {
+          "text": "Expired milk from supermarkets",
+          "isCorrect": false,
+          "rationale": "Supermarket waste is mentioned generally, but the specific dairy residue examples given for research were whey and manure."
+        },
+        {
+          "text": "Grass clippings from dairy farms",
+          "isCorrect": false,
+          "rationale": "Grass is mentioned as a lignocellulosic crop, but the dairy-specific residues highlighted were manure and whey."
+        }
+      ],
+      "hint": "These are liquid waste streams that come from the processing of dairy products.",
+      "isCorrect": null
+    },
+    {
+      "question": "How do researchers propose to address the 'Food vs Fuel' debate when using agricultural products for energy?",
+      "answerOptions": [
+        {
+          "text": "By focusing on agricultural residues like corn stover and wheat straw rather than the food itself.",
+          "isCorrect": true,
+          "rationale": "The panelists suggest using residues (the non-food parts of the plant) and purpose-grown energy crops on non-food land."
+        },
+        {
+          "text": "By mandating that everyone eats 20% less food to save resources for fuel.",
+          "isCorrect": false,
+          "rationale": "There is no suggestion of reducing food consumption; the focus is on utilizing waste and non-food parts of crops."
+        },
+        {
+          "text": "By only making fuel in countries where there is no farming.",
+          "isCorrect": false,
+          "rationale": "The goal is to produce fuel in diverse regions, including the Midwest, where farming is a primary industry."
+        },
+        {
+          "text": "By replacing all human food with synthetic laboratory-grown proteins.",
+          "isCorrect": false,
+          "rationale": "The discussion is about fuel production from biomass, not the total replacement of the global food supply chain."
+        }
+      ],
+      "hint": "Think about the 'leftovers' from harvesting food crops that are usually left in the field.",
+      "isCorrect": null
+    },
+    {
+      "question": "What is a 'tipping fee' and how does it relate to the cost of SAF feedstocks?",
+      "answerOptions": [
+        {
+          "text": "It is a payment made to a SAF producer to take away and process waste, potentially lowering fuel costs.",
+          "isCorrect": true,
+          "rationale": "In the case of Municipal Solid Waste, producers might be paid to receive the feedstock, which offsets production expenses."
+        },
+        {
+          "text": "It is a voluntary tip given by airline passengers to support green energy.",
+          "isCorrect": false,
+          "rationale": "Tipping fees are industrial waste disposal fees, not voluntary donations from individual travellers."
+        },
+        {
+          "text": "It is a tax on the weight of the aircraft to encourage lighter planes.",
+          "isCorrect": false,
+          "rationale": "Tipping fees are related to the feedstock acquisition process, not the operational weight of the aircraft."
+        },
+        {
+          "text": "It is a bonus paid to farmers for reaching a certain yield of corn.",
+          "isCorrect": false,
+          "rationale": "While farmers might receive incentives, a tipping fee specifically refers to being paid to accept waste materials."
+        }
+      ],
+      "hint": "This fee is common in the waste management industry when someone drops off rubbish at a landfill.",
+      "isCorrect": null
+    },
+    {
+      "question": "Which organisation leads the development and deployment of alternative jet fuels through a coalition of airlines, manufacturers, and government agencies?",
+      "answerOptions": [
+        {
+          "text": "CAAFI",
+          "isCorrect": true,
+          "rationale": "The Commercial Aviation Alternative Fuels Initiative (CAAFI) is the coalition led by Steve Zanka that coordinates these stakeholders."
+        },
+        {
+          "text": "Clean Fuels Michigan",
+          "isCorrect": false,
+          "rationale": "While active in SAF, Clean Fuels Michigan is a state-specific trade association, not the primary national/international coalition mentioned."
+        },
+        {
+          "text": "Wisconsin Energy Institute",
+          "isCorrect": false,
+          "rationale": "WEI is a university-based research institute that hosted the forum, not the industry-wide coalition itself."
+        },
+        {
+          "text": "The Ho-Chunk Nation",
+          "isCorrect": false,
+          "rationale": "The Ho-Chunk Nation is the ancestral home of the land UW-Madison occupies, mentioned in the land acknowledgement, not a fuel coalition."
+        }
+      ],
+      "hint": "The acronym represents the 'Commercial Aviation Alternative Fuels Initiative'.",
+      "isCorrect": null
+    },
+    {
+      "question": "What is the primary challenge associated with using pyrolysis oil in existing refineries, according to Elvis Ebocad?",
+      "answerOptions": [
+        {
+          "text": "It contains over a thousand different components, making it very hard to upgrade.",
+          "isCorrect": true,
+          "rationale": "Elvis notes that the extreme complexity of pyrolysis oil (1000+ components) makes it much more challenging than the lignin oil they are developing."
+        },
+        {
+          "text": "It is too expensive to transport because it must be kept at freezing temperatures.",
+          "isCorrect": false,
+          "rationale": "The text does not mention freezing requirements for transport; the primary issue is the chemical complexity."
+        },
+        {
+          "text": "It smells like burning rubber and cannot be used near residential areas.",
+          "isCorrect": false,
+          "rationale": "The challenge is technical and chemical integration within a refinery, not the scent of the raw oil."
+        },
+        {
+          "text": "It is currently illegal to produce pyrolysis oil in the United States.",
+          "isCorrect": false,
+          "rationale": "Pyrolysis oil production is legal and widely researched; the barrier is the difficulty of refining it into high-quality fuel."
+        }
+      ],
+      "hint": "Consider the number of different chemical compounds found within this specific type of bio-oil.",
+      "isCorrect": null
+    },
+    {
+      "question": "Which international airport has been receiving continuous deliveries of SAF since March 2016?",
+      "answerOptions": [
+        {
+          "text": "LAX (Los Angeles International)",
+          "isCorrect": true,
+          "rationale": "Steve Zanka mentions that SAF has been delivered continuously to LAX since the first commercial SAF flight in 2016."
+        },
+        {
+          "text": "Detroit Metropolitan Airport",
+          "isCorrect": false,
+          "rationale": "Detroit is mentioned as a major hub for Delta, but LAX is specifically cited for its long-term continuous SAF deliveries."
+        },
+        {
+          "text": "London Heathrow",
+          "isCorrect": false,
+          "rationale": "While European airports are active in SAF, LAX is the specific example given in the source for continuous delivery since 2016."
+        },
+        {
+          "text": "Chicago O'Hare",
+          "isCorrect": false,
+          "rationale": "The source material highlights LAX as the primary early adopter for continuous SAF supply in the US."
+        }
+      ],
+      "hint": "This major West Coast hub was the first to implement continuous SAF deliveries.",
+      "isCorrect": null
+    },
+    {
+      "question": "According to Tim Donohue, what is a key reason for siting SAF refineries near agricultural or forestry areas?",
+      "answerOptions": [
+        {
+          "text": "The refineries need to be close to the abundant feedstock to reduce transportation costs.",
+          "isCorrect": true,
+          "rationale": "Refineries need to be located near the feedstocks they process to ensure economic viability and steady supply."
+        },
+        {
+          "text": "Farmers are the only people allowed to work in the refineries.",
+          "isCorrect": false,
+          "rationale": "Workforces for refineries are diverse and include engineers and technicians, not just local agricultural workers."
+        },
+        {
+          "text": "SAF only works if it is produced in a high-altitude rural environment.",
+          "isCorrect": false,
+          "rationale": "The efficacy of SAF is not dependent on the altitude of the production site, but the logistics of the feedstock."
+        },
+        {
+          "text": "Forestry areas provide natural camouflage for the industrial equipment.",
+          "isCorrect": false,
+          "rationale": "Siting is based on economic and logistical efficiency, not a need to hide the facilities."
+        }
+      ],
+      "hint": "Think about the logistical challenges of moving bulky biomass over long distances.",
+      "isCorrect": null
+    },
+    {
+      "question": "Which program is the piston aviation equivalent of the SAF initiatives for commercial jets?",
+      "answerOptions": [
+        {
+          "text": "PAFI (Piston Aviation Fuels Initiative)",
+          "isCorrect": true,
+          "rationale": "Steve Zanka identifies PAFI and the Eagle program as the separate activities focused on unleaded fuels for piston aircraft."
+        },
+        {
+          "text": "ASTM International",
+          "isCorrect": false,
+          "rationale": "ASTM is the standard-setting body for many industries, not a specific initiative for piston aviation fuels."
+        },
+        {
+          "text": "The Great Lakes Bioenergy Research Centre",
+          "isCorrect": false,
+          "rationale": "This centre focuses on basic research into biomass conversion, not specifically on the piston aviation fuel market."
+        },
+        {
+          "text": "CAAFI",
+          "isCorrect": false,
+          "rationale": "CAAFI is explicitly focused on commercial aviation (jets), whereas PAFI handles the piston-engine sector."
+        }
+      ],
+      "hint": "This initiative's name directly reflects its focus on 'Piston Aviation'.",
+      "isCorrect": null
+    },
+    {
+      "question": "How many SAF pathways are currently 'in the process' of being qualified, in addition to the eight already defined?",
+      "answerOptions": [
+        {
+          "text": "12",
+          "isCorrect": true,
+          "rationale": "Steve Zanka notes that while there are eight defined pathways, there are another 12 currently in the qualification process."
+        },
+        {
+          "text": "4",
+          "isCorrect": false,
+          "rationale": "Four is the number of additional co-processing pathways in process, whereas there are 12 for standalone SAF."
+        },
+        {
+          "text": "50",
+          "isCorrect": false,
+          "rationale": "50 is far higher than the 12 pathways currently cited as being in the active qualification pipeline."
+        },
+        {
+          "text": "2",
+          "isCorrect": false,
+          "rationale": "There are significantly more than two pathways being developed, with 12 specifically mentioned as being in the pipeline."
+        }
+      ],
+      "hint": "The number is in the low teens, indicating a robust pipeline of future technologies.",
+      "isCorrect": null
+    },
+    {
+      "question": "What does the 45Z federal tax credit specifically incentivise in the US?",
+      "answerOptions": [
+        {
+          "text": "Clean fuel production",
+          "isCorrect": true,
+          "rationale": "The 45Z credit is identified as the 'clean fuel production tax credit' for sustainable aviation fuel and other fuels."
+        },
+        {
+          "text": "The purchase of electric vehicles for personal use.",
+          "isCorrect": false,
+          "rationale": "The 45Z credit is focused on fuel production rather than consumer vehicle purchases."
+        },
+        {
+          "text": "The construction of new international airports.",
+          "isCorrect": false,
+          "rationale": "This credit is directed at the fuel industry and production, not general aviation infrastructure like airport terminals."
+        },
+        {
+          "text": "The hiring of retired airline pilots as consultants.",
+          "isCorrect": false,
+          "rationale": "The credit is a production-based incentive for the fuels themselves, not a labour or consulting subsidy."
+        }
+      ],
+      "hint": "It is a credit specifically designed for the 'production' side of the clean energy industry.",
+      "isCorrect": null
+    },
+    {
+      "question": "True or False: Modern jet fuel must satisfy criteria for use as a swelling agent for elastomer seals in aircraft engines.",
+      "answerOptions": [
+        {
+          "text": "True",
+          "isCorrect": true,
+          "rationale": "The presentation notes that fuel is used as a 'swelling agent' to ensure seals in the engine and airframe function correctly."
+        },
+        {
+          "text": "False",
+          "isCorrect": false,
+          "rationale": "This is incorrect because the source material explicitly lists serving as a swelling agent as one of the critical integrated functions of jet fuel."
+        }
+      ],
+      "hint": "Consider the mechanical parts of an engine that might need to be kept tight to prevent leaks.",
+      "isCorrect": null
+    }
+  ],
+  "topics": {
+    "covered": [
+      "Sustainable Aviation Fuel (SAF) definitions",
+      "Jet Fuel Composition and Standards",
+      "ASTM D7566 Qualification Pathways",
+      "Feedstock varieties for Bio-refineries",
+      "Policy incentives and LCFS",
+      "The role of Co-processing in refineries",
+      "Aviation sector production goals",
+      "Economic challenges and co-product value"
+    ],
+    "followUp": [
+      "Life cycle carbon analysis for SAF",
+      "Advanced thermochemical conversion processes",
+      "International aviation carbon regulations (CORSIA)",
+      "Developments in Piston Aviation Fuels (unleaded alternatives)",
+      "Global biomass availability and land use impact"
+    ]
+  }
+}
